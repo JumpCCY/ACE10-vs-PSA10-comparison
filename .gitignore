@@ -1,1 +1,10 @@
+# secrets: your eBay keys, never upload these
 backend/.env
+
+# Python cache files (made automatically every time Python runs)
+__pycache__/
+*.pyc
+
+# big data files that backend/jobs/alt_card_ids.py rebuilds
+backend/data/alt_card_ids.csv
+backend/data/alt_sets.csv

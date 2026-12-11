@@ -1,0 +1,11 @@
+# install with:  pip install -r requirements.txt
+fastapi
+uvicorn
+apscheduler
+requests
+python-dotenv
+
+# only used by backend/app/scraper.py (the old eBay sold scraping); remove when that file goes
+beautifulsoup4
+playwright
+numpy

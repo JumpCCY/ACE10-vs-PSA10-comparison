@@ -10,7 +10,7 @@ from dotenv import load_dotenv, dotenv_values
 import csv
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-TOPCHASE_PATH = os.path.join(BASE_DIR, "../data/top_chase.txt")
+TOPCHASE_PATH = os.path.join(BASE_DIR, "../data/top_chase.csv")
 
 load_dotenv()
 CLIENT_ID = os.getenv('CLIENT_ID')
